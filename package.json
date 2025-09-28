@@ -1,0 +1,21 @@
+{
+  "name": "mongo-tuts",
+  "version": "1.0.0",
+  "description": "mongo db and express setup",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "author": "yarcx",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3"
+  }
+}
