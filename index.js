@@ -8,8 +8,9 @@ import {
   getOneItemFromList,
   updateList,
 } from "./controllers.js";
-
-const PORT = 3000;
+import dotenv from "dotenv";
+dotenv.config(".env");
+const PORT = process.env.PORT || 3000;
 
 const app = express();
 app.use(express.json());
@@ -23,7 +24,7 @@ ConnectDb(async (err) => {
   } catch (error) {
     console.log({ error });
   }
-});
+}, process.env.MONGO_URI);
 
 app.get("/", getAllList);
 app.post("/", addToList);
